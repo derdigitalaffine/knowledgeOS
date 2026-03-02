@@ -78,6 +78,10 @@ Pflichtwerte in `.env`:
 - `MONGO_PASSWORD`
 - `ENCRYPTION_KEY`
 
+Hinweis:
+- Compose ist jetzt auf **fail-fast** gestellt. Fehlen diese Variablen, bricht `compose up` sofort mit klarer Fehlermeldung ab.
+- Redis läuft mit `maxmemory-policy noeviction` (empfohlen für BullMQ), damit Queue-Daten nicht unter Speicherdruck verworfen werden.
+
 Für `ENCRYPTION_KEY` wird ein 32-Byte-Wert erwartet (oder 64 Hex-Zeichen).
 
 Beispiel-Generierung:
@@ -200,7 +204,11 @@ Details:
 - [Datenmodell](docs/DATENMODELL.md)
 - [Betrieb und Deployment](docs/BETRIEB.md)
 - [Frontend](docs/FRONTEND.md)
+- [Release-Prozess](docs/RELEASE_PROZESS.md)
 - [GitHub Repo + Main Branch Protection](docs/GITHUB_REPO_UND_BRANCH_PROTECTION.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
 
 ## GitHub Setup Automation
 
