@@ -202,6 +202,15 @@ Details:
 - [Frontend](docs/FRONTEND.md)
 - [GitHub Repo + Main Branch Protection](docs/GITHUB_REPO_UND_BRANCH_PROTECTION.md)
 
+## GitHub Setup Automation
+
+- CI-Workflow für `main`/PRs: `.github/workflows/ci.yml`
+- Automationsskript für Public Repo + Main Protection:
+
+```bash
+./scripts/create_public_repo_secure_main.sh <github-owner> <repo-name>
+```
+
 ## Wichtige Hinweise zum Reifegrad
 
 - Mehrere Skills sind aktuell **Scaffolds** und liefern noch keine echte Datenaufnahme (`imap`, `playwright`, `rest-api`, `linkedin`, `messaging`).

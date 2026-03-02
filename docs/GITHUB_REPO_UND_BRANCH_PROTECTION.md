@@ -21,6 +21,20 @@ git add .
 git commit -m "docs: initial full documentation and project baseline"
 ```
 
+## Schneller Weg per Skript
+
+Im Repository liegt ein Automationsskript:
+
+```bash
+./scripts/create_public_repo_secure_main.sh <owner> <repo>
+```
+
+Das Skript:
+- erstellt das Repo als `public` (falls noch nicht vorhanden),
+- setzt `origin`,
+- pusht `main`,
+- aktiviert Branch Protection für `main`.
+
 ## 2. Öffentliches Repo anlegen und pushen
 
 Beispiel:
